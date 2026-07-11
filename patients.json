@@ -1,0 +1,11 @@
+{"P001": {"name": "John Doe", "age": 30, "diagnosis": "Hypertension"},
+    "P002": {"name": "Jane Smith", "age": 25, "diagnosis": "Diabetes"}, 
+    "P003": {"name": "Alice Johnson", "age": 40, "diagnosis": "Asthma"},
+    "P004": {"name": "Bob Brown", "age": 50, "diagnosis": "Heart Disease"},
+    "P005": {"name": "Charlie Davis", "age": 35, "diagnosis": "Arthritis"},
+    "P006": {"name": "Diana Evans", "age": 28, "diagnosis": "Migraine"},
+    "P007": {"name": "Ethan Wilson", "age": 45, "diagnosis": "Chronic Kidney Disease"},
+    "P008": {"name": "Fiona Clark", "age": 32,  "diagnosis": "Thyroid Disorder"},
+    "P009": {"name": "George Lewis", "age": 38, "diagnosis": "Chronic Obstructive Pulmonary Disease"},
+    "P010": {"name": "Hannah Walker", "age": 29,    "diagnosis": "Anemia"}  
+}
