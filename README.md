@@ -20,8 +20,8 @@ Before running this project, ensure you have Python 3.8+ installed.
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
-   cd your-repo-name
+   git clone [https://github.com/ram-ginnare/fastapi-tutorials.git](https://github.com/ram-ginnare/fastapi-tutorials.git)
+   cd fastapi-tutorials
 
 2. Create a virtual environment:
     python -m venv venv
